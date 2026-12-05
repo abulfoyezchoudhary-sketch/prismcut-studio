@@ -1,0 +1,20 @@
+[package]
+name = "prism_render"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+prism_time = { path = "../prism_time" }
+prism_math = { path = "../prism_math" }
+prism_color = { path = "../prism_color" }
+prism_effects = { path = "../prism_effects" }
+prism_gpu = { path = "../prism_gpu" }
+prism_project = { path = "../prism_project" }
+rayon = { workspace = true }
+thiserror = { workspace = true }
+vello_cpu = "0.4"
+kurbo = "0.13"
+fontique = "0.13"
+skrifa = "0.49"
+

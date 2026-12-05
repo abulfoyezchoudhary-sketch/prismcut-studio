@@ -1,0 +1,22 @@
+[package]
+name = "prism_app"
+version.workspace = true
+edition.workspace = true
+authors = ["RivalogStudio"]
+license.workspace = true
+
+[dependencies]
+eframe = "0.38"
+egui = "0.38"
+egui_dock = "0.23"
+prism_time = { path = "../prism_time" }
+prism_math = { path = "../prism_math" }
+prism_color = { path = "../prism_color" }
+prism_effects = { path = "../prism_effects" }
+prism_gpu = { path = "../prism_gpu" }
+prism_project = { path = "../prism_project" }
+prism_media = { path = "../prism_media" }
+prism_audio = { path = "../prism_audio" }
+prism_render = { path = "../prism_render" }
+prism_engine = { path = "../prism_engine" }
+

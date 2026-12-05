@@ -1,0 +1,15 @@
+[package]
+name = "prism_audio"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+prism_time = { path = "../prism_time" }
+prism_project = { path = "../prism_project" }
+cpal = "0.18"
+thiserror = { workspace = true }
+
+[dev-dependencies]
+prism_color = { path = "../prism_color" }
+

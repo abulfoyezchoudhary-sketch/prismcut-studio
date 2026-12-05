@@ -1,0 +1,26 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/prism_time",
+    "crates/prism_math",
+    "crates/prism_color",
+    "crates/prism_effects",
+    "crates/prism_gpu",
+    "crates/prism_project",
+    "crates/prism_media",
+    "crates/prism_audio",
+    "crates/prism_render",
+    "crates/prism_engine",
+    "crates/prism_app",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "MIT OR Apache-2.0"
+
+[workspace.dependencies]
+serde = { version = "1.0", features = ["derive"] }
+rayon = "1.10"
+thiserror = "2.0"
+
